@@ -1,0 +1,18 @@
+[package]
+name = "ara947"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 947 Privacidade Diferencial — consultas agregadas com ruído de Laplace e orçamento épsilon, locais, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara947"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara947"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
